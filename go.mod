@@ -1,6 +1,6 @@
 module github.com/mona-actions/gh-migrate-releases
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/gofri/go-github-ratelimit v1.1.0
@@ -40,7 +40,7 @@ require (
 	golang.org/x/exp v0.0.0-20230905200255-921286631fa9 // indirect
 	golang.org/x/sys v0.20.0 // indirect
 	golang.org/x/term v0.20.0 // indirect
-	golang.org/x/text v0.15.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
